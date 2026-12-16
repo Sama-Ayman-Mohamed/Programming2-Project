@@ -16,7 +16,7 @@ import racing.ui.MenuScene;
 import racing.ui.RaceScene;
 
 /** Entry point. Only job: switch between the menu scene and the race scene. */
-public class Main extends Application {
+public class Programming2Project extends Application {
 
     private Stage stage;
     private RaceScene currentRace;
