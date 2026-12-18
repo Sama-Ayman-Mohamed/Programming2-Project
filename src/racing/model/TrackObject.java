@@ -18,13 +18,17 @@ public abstract class TrackObject {
     /**
      * What happens to the vehicle that touches this object.
      * Returns true if something NEW happened (used to play a sound only once).
+     * @param v
+     * @return 
      */
     public abstract boolean applyEffect(Vehicle v);
 
-    /** The sound/event that goes with this object. */
+    /** The sound/event that goes with this object.
+     * @return  */
     public abstract RaceEvent getEvent();
 
-    /** Only used by the drawing code to choose a look. */
+    /** Only used by the drawing code to choose a look.
+     * @return  */
     public abstract String getKind();
 
     protected void deactivate() { active = false; }

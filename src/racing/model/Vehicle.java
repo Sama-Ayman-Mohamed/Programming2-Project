@@ -58,7 +58,8 @@ public abstract class Vehicle {
     /** Called when the vehicle hits an obstacle. Every type reacts differently. */
     public abstract void onObstacleHit();
 
-    /** Short text describing the special behavior (shown in the menu). */
+    /** Short text describing the special behavior (shown in the menu).
+     * @return  */
     public abstract String getSpecialEffect();
 
     // ---------- helpers for subclasses ----------
